@@ -103,6 +103,20 @@ document.getElementById('backBtn').onclick = () => {
     topicReportView.style.display = 'none';
     document.getElementById('topicSelectionPane').style.display = 'block';
     disableCompletedTopics();
+    // Toggle top-level overall results button if all topics completed
+    const showOverallTop = document.getElementById('showOverallResultsBtnTop');
+    if (showOverallTop) {
+        if (completedTopics.length && currentModuleData.topics && completedTopics.length === currentModuleData.topics.length) {
+            showOverallTop.style.display = '';
+            showOverallTop.onclick = () => {
+                document.getElementById('topicSelectionPane').style.display = 'none';
+                showOverallResults();
+            };
+        } else {
+            showOverallTop.style.display = 'none';
+            showOverallTop.onclick = null;
+        }
+    }
 };
 
 function switchToTopic(topicIndex) {
@@ -1388,7 +1402,7 @@ async function downloadOverallResultsPdf() {
     const margin = 12;
     const lineH = 6;
     const bottomMargin = 15; // space reserved for footer/page number
-    let yPos = 20;
+    let yPos = 10;
 
     const col1Width = 80; // Question
     const col2Width = 35; // Status
