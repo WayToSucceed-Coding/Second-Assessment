@@ -479,15 +479,15 @@
           "explanation": "& operator returns intersection of sets."
         },
         {
-          "question": "What will the following code output?\nnumbers = [10, 20, 30, 40]\nfor num in numbers:\n    print(num, end=\" \")",
+          "question": "What will be the output of the following code?\nnumbers = [10, 20, 30, 40]\nnumbers.insert(2, 25)\nprint(numbers)",
           "options": [
-            "10 20 30 40",
-            "40 30 20 10",
-            "40",
-            "Error"
+            "[10, 20, 25, 30, 40]",
+            "[10, 25, 20, 30, 40]",
+            "[10, 20, 30, 25, 40]",
+            "[25, 10, 20, 30, 40]"
           ],
           "answer": 0,
-          "explanation": "Iterates through the list in order."
+          "explanation": "The insert() method adds an element at the specified index. Here, 25 is inserted at index 2, shifting the rest of the elements to the right, resulting in [10, 20, 25, 30, 40]."
         },
         {
           "question": "What does the not in operator do?",
