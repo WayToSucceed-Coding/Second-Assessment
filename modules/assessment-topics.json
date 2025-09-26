@@ -419,7 +419,7 @@
           "explanation": "The append() method adds its argument as a single element to the end of the list. Here, [5, 2] is added as a nested list, so numbers becomes [45, 15, 35, [5, 2]]."
         },
         {
-          "question": "Can tuples contain different data types?",
+          "question": "Can tuples contain elements of different data types?",
           "options": [
             "Yes",
             "No"
