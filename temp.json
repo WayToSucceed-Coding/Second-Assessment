@@ -1,0 +1,464 @@
+{
+  "moduleName": "Module 1",
+  "topics": [
+
+    {
+      "name": "Lists",
+      "description": "Working with Python lists",
+      "mcqs": [
+       
+      ],
+      "codeTasks": [
+        {
+          "question": "Write a function named `average(lst)` that calculates and returns the average of all numbers in the given list.\n\nFollow these steps:\n1. Find the sum of all numbers in the list.\n2. Find the number of elements in the list.\n3. Divide the sum by the number of elements to get the average.\n4. Return the average value.\n\n",
+          "starterCode": "# Your code here\n",
+          "expectedOutput": "average([1, 2, 3, 4]) → 2.5",
+          "solutionCode": "def average(lst):\n    total = sum(lst)\n    count = len(lst)\n    return total / count if count != 0 else 0",
+          "testCases": [
+            {
+              "mode": "function",
+              "call": {
+                "name": "average",
+                "args": [
+                  [
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                ]
+              },
+              "expectedReturn": 2.5
+            },
+            {
+              "mode": "function",
+              "call": {
+                "name": "average",
+                "args": [
+                  [
+                    10,
+                    0
+                  ]
+                ]
+              },
+              "expectedReturn": 5
+            }
+          ],
+          "structureRequirements": {
+            "mustUseForLoop": false,
+            "mustUseWhileLoop": false,
+            "forbidden": [
+              "eval(",
+              "exec("
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tuples",
+      "description": "Working with Python tuples",
+      "mcqs": [
+       
+      ],
+      "codeTasks": [
+        {
+          "question": "Write a function named `max_in_tuple(t)` that returns the largest element in a given tuple.\n\nFollow these steps:\n1. Check if the tuple is not empty.\n2. Find the maximum element in the tuple.\n3. Return the maximum value.\n\n",
+          "starterCode": "# Your code here\n",
+          "expectedOutput": "max_in_tuple((1, 5, 3)) → 5",
+          "solutionCode": "def max_in_tuple(t):\n    if len(t) == 0:\n        return None\n    maximum = t[0]\n    for num in t:\n        if num > maximum:\n            maximum = num\n    return maximum",
+          "testCases": [
+            {
+              "mode": "function",
+              "call": {
+                "name": "max_in_tuple",
+                "args": [
+                  [
+                    1,
+                    5,
+                    3
+                  ]
+                ]
+              },
+              "expectedReturn": 5
+            },
+            {
+              "mode": "function",
+              "call": {
+                "name": "max_in_tuple",
+                "args": [
+                  [
+                    -2,
+                    -9,
+                    -1
+                  ]
+                ]
+              },
+              "expectedReturn": -1
+            },
+            {
+              "mode": "function",
+              "call": {
+                "name": "max_in_tuple",
+                "args": [
+                  []
+                ]
+              },
+              "expectedReturn": null
+            }
+          ],
+          "structureRequirements": {
+            "mustUseForLoop": true,
+            "mustUseWhileLoop": false,
+            "forbidden": [
+              "max("
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dictionaries",
+      "description": "Working with Python dictionaries",
+      "mcqs": [
+        
+      ],
+      "codeTasks": [
+        {
+          "question": "Complete the function `get_value(d, key)` that returns the value for the given key in dictionary `d`. If the key does not exist, return the string `'Not found'`.\n\nSteps:\n1. Check if the key exists in the dictionary.\n2. If yes, return its value.\n3. Otherwise, return `'Not found'`.\n\n",
+          "starterCode": "def get_value(d, key):\n    # Your code here\n    pass",
+          "expectedOutput": "get_value({'a':1}, 'b') → 'Not found'",
+          "solutionCode": "def get_value(d, key):\n    if key in d:\n        return d[key]\n    else:\n        return 'Not found'",
+          "testCases": [
+            {
+              "mode": "function",
+              "call": {
+                "name": "get_value",
+                "args": [
+                  {
+                    "a": 1
+                  },
+                  "a"
+                ]
+              },
+              "expectedReturn": 1
+            },
+            {
+              "mode": "function",
+              "call": {
+                "name": "get_value",
+                "args": [
+                  {
+                    "a": 1
+                  },
+                  "b"
+                ]
+              },
+              "expectedReturn": "Not found"
+            },
+            {
+              "mode": "function",
+              "call": {
+                "name": "get_value",
+                "args": [
+                  {},
+                  "x"
+                ]
+              },
+              "expectedReturn": "Not found"
+            }
+          ],
+          "structureRequirements": {
+            "mustUseIfCondition": true,
+            "forbidden": [
+              "get("
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sets",
+      "description": "Working with Python sets",
+      "mcqs": [
+       
+      ],
+      "codeTasks": [
+        {
+          "question": "Complete the function `common_elements(s1, s2)` that returns a set of elements common to both sets.\n\nSteps:\n1. Convert both inputs into sets.\n2. Find the common elements present in both sets using &.\n3. Return the resulting set.\n\n",
+          "starterCode": "def common_elements(s1, s2):\n    # Your code here\n    pass",
+          "expectedOutput": "common_elements({1,2,3}, {2,3,4}) → {2, 3}",
+          "solutionCode": "def common_elements(s1, s2):\n    result = set()\n    for item in s1:\n        if item in s2:\n            result.add(item)\n    return result",
+          "testCases": [
+            {
+              "mode": "function",
+              "call": {
+                "name": "common_elements",
+                "args": [
+                  [
+                    1,
+                    2,
+                    3
+                  ],
+                  [
+                    2,
+                    3,
+                    4
+                  ]
+                ]
+              },
+              "expectedPy": "{2, 3}"
+            },
+            {
+              "mode": "function",
+              "call": {
+                "name": "common_elements",
+                "args": [
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              },
+              "expectedPy": "{1}"
+            },
+            {
+              "mode": "function",
+              "call": {
+                "name": "common_elements",
+                "args": [
+                  [],
+                  [
+                    5,
+                    6
+                  ]
+                ]
+              },
+              "expectedPy": "set()"
+            }
+          ],
+          "structureRequirements": {
+            "mustUseForLoop": false,
+            "forbidden": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "Iterating Through Iterables",
+      "description": "Loops and iteration over different Python iterables",
+      "mcqs": [
+        
+        {
+          "question": "What will this code print?\nmy_tuple = (1, 2, 3)\nfor val in my_tuple:\n    print(val * 2, end=\" \")",
+          "options": [
+            "2 4 6",
+            "1 2 3",
+            "2 3 4 5 6",
+            "Error"
+          ],
+          "answer": 0,
+          "explanation": "Each element is multiplied by 2.",
+          "topic": "Iterating Through Iterables"
+        },
+        {
+          "question": "What is the correct way to iterate through a dictionary?\nfruit_count = {\"apple\": 2, \"orange\": 3}\nfor key in fruit_count:\n    print(key, fruit_count[key])",
+          "options": [
+            "apple orange",
+            "apple 2 orange 3",
+            "apple: 2 orange: 3",
+            "Error"
+          ],
+          "answer": 1,
+          "explanation": "Iterating keys and accessing their values prints key-value pairs.",
+          "topic": "Iterating Through Iterables"
+        },
+        {
+          "question": "What will this code print?\nmy_set = {1, 2, 3}\nfor item in my_set:\n    print(item, end=\" \")",
+          "options": [
+            "1 2 3",
+            "3 2 1",
+            "Error",
+            "None"
+          ],
+          "answer": 0,
+          "explanation": "Sets are iterable; prints elements in arbitrary order (may vary).",
+          "topic": "Iterating Through Iterables"
+        },
+        {
+          "question": "Which of the following iterables cannot be used in a for loop?",
+          "options": [
+            "Lists",
+            "Tuples",
+            "Dictionaries",
+            "None of the above"
+          ],
+          "answer": 3,
+          "explanation": "All listed types are iterable; 'None of the above' is correct.",
+          "topic": "Iterating Through Iterables"
+        }
+      ],
+      "codeTasks": [
+        {
+          "question": "Complete the function `find_duplicates(lst)` that returns a set of elements that occur more than once in the given list. Use a for loop to iterate through the list.\n\nSteps:\n1. Initialize two empty sets: `seen` and `duplicates`.\n2. Iterate through the elements of `lst` using a for loop.\n3. If an element is already in `seen`, add it to `duplicates`. Otherwise, add it to `seen`.\n4. Return the `duplicates` set.\n\n",
+          "starterCode": "def find_duplicates(lst):\n    # Your code here\n    pass",
+          "expectedOutput": "find_duplicates([1, 2, 2, 3, 4, 4]) → {2, 4}",
+          "solutionCode": "def find_duplicates(lst):\n    seen = set()\n    duplicates = set()\n    for item in lst:\n        if item in seen:\n            duplicates.add(item)\n        else:\n            seen.add(item)\n    return duplicates",
+          "testCases": [
+            {
+              "mode": "function",
+              "call": {
+                "name": "find_duplicates",
+                "args": [
+                  [
+                    1,
+                    2,
+                    2,
+                    3,
+                    4,
+                    4
+                  ]
+                ]
+              },
+              "expectedPy": "{2, 4}"
+            },
+            {
+              "mode": "function",
+              "call": {
+                "name": "find_duplicates",
+                "args": [
+                  [
+                    5,
+                    5,
+                    5,
+                    5
+                  ]
+                ]
+              },
+              "expectedPy": "{5}"
+            },
+            {
+              "mode": "function",
+              "call": {
+                "name": "find_duplicates",
+                "args": [
+                  [
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                ]
+              },
+              "expectedPy": "set()"
+            }
+          ],
+          "structureRequirements": {
+            "mustUseForLoop": true,
+            "forbidden": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "Membership Operators",
+      "description": "Using in and not in operators",
+      "mcqs": [
+        {
+          "question": "What will the following code output?\nmy_list = [1, 2, 3, 4]\nprint(5 in my_list)",
+          "options": [
+            "True",
+            "False",
+            "Error",
+            "None"
+          ],
+          "answer": 1,
+          "explanation": "5 is not in the list, so it returns False.",
+          "topic": "Membership Operators"
+        },
+        {
+          "question": "What does the not in operator do?",
+          "options": [
+            "Checks if an element exists in a sequence.",
+            "Removes an element from a sequence.",
+            "Checks if an element does not exist in a sequence.",
+            "None of the above."
+          ],
+          "answer": 2,
+          "explanation": "not in returns True if the element is absent in the sequence.",
+          "topic": "Membership Operators"
+        },
+        {
+          "question": "What will the output of this code be?\nmy_string = \"Python\"\nprint('y' in my_string)",
+          "options": [
+            "True",
+            "False",
+            "Error",
+            "None"
+          ],
+          "answer": 0,
+          "explanation": "'y' exists in 'Python', so it returns True.",
+          "topic": "Membership Operators"
+        },
+        {
+          "question": "What will this code print?\nmy_dict = {\"key1\": \"value1\", \"key2\": \"value2\"}\nprint(\"key1\" in my_dict)",
+          "options": [
+            "True",
+            "False",
+            "Error",
+            "None"
+          ],
+          "answer": 0,
+          "explanation": "Checking key existence in dictionary returns True.",
+          "topic": "Membership Operators"
+        },
+        {
+          "question": "What will be the result of the following expression?\nmy_set = {1, 2, 3}\nprint(4 not in my_set)",
+          "options": [
+            "True",
+            "False",
+            "Error",
+            "None"
+          ],
+          "answer": 0,
+          "explanation": "4 is not in the set, so it returns True.",
+          "topic": "Membership Operators"
+        }
+      ],
+      "codeTasks": [
+        {
+          "question": "Write a program that checks if the entered password contains the '@' character using a membership operator. If it contains '@', print 'Valid password'; otherwise, print 'Invalid password'.",
+          "starterCode": "password = input('Enter password: ')\n# Your code here",
+          "expectedOutput": "Enter password: my@pass → Valid password",
+          "solutionCode": "password = input('Enter password: ')\nif '@' in password:\n    print('Valid password')\nelse:\n    print('Invalid password')",
+          "testCases": [
+            {
+              "mode": "io",
+              "input": [
+                "my@pass"
+              ],
+              "expected": "Valid password"
+            },
+            {
+              "mode": "io",
+              "input": [
+                "mypassword"
+              ],
+              "expected": "Invalid password"
+            }
+          ],
+          "structureRequirements": {
+            "mustUseForLoop": false,
+            "mustUseWhileLoop": false,
+            "functions": [],
+            "forbidden": []
+          }
+        }
+      ]
+    }
+  ]
+}

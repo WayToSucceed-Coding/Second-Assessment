@@ -2,8 +2,8 @@
   "moduleName": "Module 1",
   "topics": [
     {
-      "name": "Introduction + Basics",
-      "description": "Basic Python concepts, variables, data types, input and comments",
+      "name": "Python Fundamentals",
+      "description": "",
       "mcqs": [
         {
           "question": "What is the data type of the following variable?\n\ni='Hello'",
@@ -14,8 +14,7 @@
             "dict"
           ],
           "answer": 1,
-          "explanation": "i is a string because it's enclosed in quotes.",
-          "topic": "Introduction + Basics"
+          "explanation": "i is a string because it's enclosed in quotes."
         },
         {
           "question": "What is the output of the following code?\n\nx = 42\nprint(type(x))",
@@ -26,8 +25,7 @@
             "<class 'bool'>"
           ],
           "answer": 0,
-          "explanation": "42 is an integer, so type(x) returns <class 'int'>.",
-          "topic": "Introduction + Basics"
+          "explanation": "42 is an integer, so type(x) returns <class 'int'>."
         },
         {
           "question": "What is the purpose of the input() function in Python?",
@@ -38,8 +36,7 @@
             "To declare a variable"
           ],
           "answer": 1,
-          "explanation": "input() is used to get user input from the console.",
-          "topic": "Introduction + Basics"
+          "explanation": "input() is used to get user input from the console."
         },
         {
           "question": "Which of the following statements is used to write a comment in Python?",
@@ -50,8 +47,7 @@
             "/* This is a comment */"
           ],
           "answer": 2,
-          "explanation": "Python uses # to write single-line comments.",
-          "topic": "Introduction + Basics"
+          "explanation": "Python uses # to write single-line comments."
         }
       ],
       "codeTasks": [
@@ -91,8 +87,8 @@
       ]
     },
     {
-      "name": "Arithmetic Operators",
-      "description": "Python arithmetic operations and operator usage",
+      "name": "Operators and Conditional Programming",
+      "description": "",
       "mcqs": [
         {
           "question": "What is the result of the following code?\nprint(10 / 3)",
@@ -103,8 +99,7 @@
             "Error"
           ],
           "answer": 1,
-          "explanation": "Division of integers in Python returns a float.",
-          "topic": "Arithmetic Operators"
+          "explanation": "Division of integers in Python returns a float."
         },
         {
           "question": "What will the following code output?\nprint(7 % 2)",
@@ -115,8 +110,7 @@
             "3"
           ],
           "answer": 0,
-          "explanation": "The modulo operator % returns the remainder of division.",
-          "topic": "Arithmetic Operators"
+          "explanation": "The modulo operator % returns the remainder of division."
         },
         {
           "question": "Which operator is used to raise a number to the power of another number?",
@@ -127,50 +121,8 @@
             "//"
           ],
           "answer": 2,
-          "explanation": "The ** operator is used for exponentiation in Python.",
-          "topic": "Arithmetic Operators"
-        }
-      ],
-      "codeTasks": [
-        {
-          "question": "Write a program that reads two integers and prints their sum and product in the format: 'Sum = X, Product = Y'.",
-          "starterCode": "# Your code here",
-          "expectedOutput": "If input is 4 and 5 → Output: Sum = 9, Product = 20",
-          "solutionCode": "a = int(input('Enter first number: '))\nb = int(input('Enter second number: '))\nprint('Sum =', a + b, ', Product =', a * b)",
-          "testCases": [
-            {
-              "mode": "io",
-              "input": [
-                "4",
-                "5"
-              ],
-              "expected": "Sum = 9, Product = 20"
-            },
-            {
-              "mode": "io",
-              "input": [
-                "7",
-                "3"
-              ],
-              "expected": "Sum = 10, Product = 21"
-            }
-          ],
-          "structureRequirements": {
-            "functions": [],
-            "mustUseForLoop": false,
-            "mustUseWhileLoop": false,
-            "forbidden": [
-              "eval(",
-              "exec("
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "name": "Relational Operators + Conditional Programming",
-      "description": "Comparisons and conditional statements",
-      "mcqs": [
+          "explanation": "The ** operator is used for exponentiation in Python."
+        },
         {
           "question": "Which of the following is a relational operator?",
           "options": [
@@ -180,8 +132,7 @@
             "or"
           ],
           "answer": 1,
-          "explanation": ">= is a relational operator; and/or are logical operators.",
-          "topic": "Relational Operators + Conditional Programming"
+          "explanation": ">= is a relational operator; and/or are logical operators."
         },
         {
           "question": "What is the result of this code?\nx = 10\ny = 5\nprint(x > y)",
@@ -192,8 +143,7 @@
             "Error"
           ],
           "answer": 0,
-          "explanation": "10 is greater than 5, so it prints True.",
-          "topic": "Relational Operators + Conditional Programming"
+          "explanation": "10 is greater than 5, so it prints True."
         },
         {
           "question": "Which relational operator checks if two values are equal?",
@@ -204,8 +154,7 @@
             "<"
           ],
           "answer": 0,
-          "explanation": "== checks equality between two values.",
-          "topic": "Relational Operators + Conditional Programming"
+          "explanation": "== checks equality between two values."
         },
         {
           "question": "What is the output of the following code?\nx = 3\ny = 4\nif x == 3:\n    print(\"Equal\")\nelse:\n    print(\"Not equal\")",
@@ -216,155 +165,44 @@
             "Error"
           ],
           "answer": 0,
-          "explanation": "x is 3, so the if condition is True and 'Equal' is printed.",
-          "topic": "Relational Operators + Conditional Programming"
+          "explanation": "x is 3, so the if condition is True and 'Equal' is printed."
         }
       ],
       "codeTasks": [
         {
-          "question": "Write a program that asks the user for a number and prints whether it is positive, negative, or zero.",
-          "starterCode": "# Your code here\n",
-          "expectedOutput": "Enter a number: 5 → Positive",
-          "solutionCode": "num = int(input('Enter a number: '))\nif num > 0:\n    print('Positive')\nelif num < 0:\n    print('Negative')\nelse:\n    print('Zero')",
+          "question": "Complete the program to check whether a number is even or odd.\n\nCode given:\n\nnum = int(input('Enter a number: '))\n\nYour task:\n1. Write an if statement to check if num is divisible by 2.\n2. If true, print 'Even number'.\n3. Otherwise, print 'Odd number'.",
+          "starterCode": "num = int(input('Enter a number: '))\n\n# Write your code here",
+          "expectedOutput": "Example 1 Input: 4 → Output: Even number\nExample 2 Input: 7 → Output: Odd number",
+          "solutionCode": "num = int(input('Enter a number: '))\n\nif num % 2 == 0:\n    print('Even number')\nelse:\n    print('Odd number')",
           "testCases": [
             {
               "mode": "io",
               "input": [
-                5
+                "4"
               ],
-              "expected": "Positive"
+              "expected": "Even number\n"
             },
             {
               "mode": "io",
               "input": [
-                -1
+                "7"
               ],
-              "expected": "Negative"
-            },
-            {
-              "mode": "io",
-              "input": [
-                0
-              ],
-              "expected": "Zero"
+              "expected": "Odd number\n"
             }
           ],
           "structureRequirements": {
-            "functions": [],
-            "mustUseForLoop": false,
-            "mustUseWhileLoop": false,
-            "forbidden": [
-              "eval(",
-              "exec("
+            "mustUseIf": true,
+            "mustUseElse": true,
+            "mustUseOperators": [
+              "%"
             ]
           }
         }
       ]
     },
     {
-      "name": "Logical Operators + Conditional Programming",
-      "description": "Logical operators and their usage",
-      "mcqs": [
-        {
-          "question": "What will be the output of the following code?\nx = True\ny = False\nprint(x and y)",
-          "options": [
-            "True",
-            "False",
-            "None",
-            "Error"
-          ],
-          "answer": 1,
-          "explanation": "x and y returns True only if both are True.",
-          "topic": "Logical Operators + Conditional Programming"
-        },
-        {
-          "question": "What will be the output of the following code?\nx = True\ny = False\nprint(x or y)",
-          "options": [
-            "True",
-            "False",
-            "None",
-            "Error"
-          ],
-          "answer": 0,
-          "explanation": "x or y returns True if at least one operand is True.",
-          "topic": "Logical Operators + Conditional Programming"
-        },
-        {
-          "question": "What will the output be for the following code?\nx = 3\ny = 5\nprint(not (x < y))",
-          "options": [
-            "True",
-            "False",
-            "None",
-            "Error"
-          ],
-          "answer": 1,
-          "explanation": "x < y is True, not True is False.",
-          "topic": "Logical Operators + Conditional Programming"
-        },
-        {
-          "question": "Which of the following is not a logical operator in Python?",
-          "options": [
-            "and",
-            "or",
-            "not",
-            "=="
-          ],
-          "answer": 3,
-          "explanation": "== is a relational operator, not a logical operator.",
-          "topic": "Logical Operators + Conditional Programming"
-        }
-      ],
-      "codeTasks": [
-        {
-          "question": "The program asks the user for a number. Print 'Fizz' if it is divisible by 3, 'Buzz' if divisible by 5, 'FizzBuzz' if divisible by both 3 and 5, otherwise print the number itself.",
-          "starterCode": "n = int(input('Enter a number: '))\n# Your code here",
-          "expectedOutput": "Input: 15 → FizzBuzz",
-          "solutionCode": "n = int(input('Enter a number: '))\nif n % 3 == 0 and n % 5 == 0:\n    print('FizzBuzz')\nelif n % 3 == 0:\n    print('Fizz')\nelif n % 5 == 0:\n    print('Buzz')\nelse:\n    print(n)",
-          "testCases": [
-            {
-              "mode": "io",
-              "input": [
-                3
-              ],
-              "expected": "Fizz"
-            },
-            {
-              "mode": "io",
-              "input": [
-                5
-              ],
-              "expected": "Buzz"
-            },
-            {
-              "mode": "io",
-              "input": [
-                15
-              ],
-              "expected": "FizzBuzz"
-            },
-            {
-              "mode": "io",
-              "input": [
-                7
-              ],
-              "expected": "7"
-            }
-          ],
-          "structureRequirements": {
-            "functions": [],
-            "mustUseForLoop": false,
-            "mustUseWhileLoop": false,
-            "forbidden": [
-              "eval(",
-              "exec("
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "name": "Strings",
-      "description": "String formatting techniques in Python",
+      "name": "String and String Methods",
+      "description": "",
       "mcqs": [
         {
           "question": "What is the output of the following code?\nname = \"Python\"\nprint(f\"Welcome to {name}!\")",
@@ -375,8 +213,7 @@
             "Error"
           ],
           "answer": 0,
-          "explanation": "f-strings replace the placeholder with the variable value.",
-          "topic": "Strings Formatting"
+          "explanation": "f-strings replace the placeholder with the variable value."
         },
         {
           "question": "Which of the following is a correct way to format a string in Python?",
@@ -387,8 +224,7 @@
             "Both a and c"
           ],
           "answer": 3,
-          "explanation": "Both a and c are valid string formatting methods.",
-          "topic": "Strings Formatting"
+          "explanation": "Both a and c are valid string formatting methods."
         },
         {
           "question": "What does the + operator do when used with strings?",
@@ -399,39 +235,8 @@
             "Subtracts them"
           ],
           "answer": 2,
-          "explanation": "+ concatenates strings in Python.",
-          "topic": "Strings Formatting"
-        }
-      ],
-      "codeTasks": [
-        {
-          "question": "You are given a string `s = 'PythonRocks'`. Store the first part `'Python'` in a variable `first` and the second part `'Rocks'` in a variable `second` using slicing. Also, store their lengths in `len1` and `len2` respectively. Then print a message in this format: `'First part: <first> (length <len1>), Second part: <second> (length <len2>)'` using an f-string or `.format()`.",
-          "starterCode": "s = 'PythonRocks'\n# Your code here",
-          "expectedOutput": "First part: Python (length 6), Second part: Rocks (length 5)",
-          "solutionCode": "first = s[:6]\nsecond = s[6:]\nlen1 = len(first)\nlen2 = len(second)\nprint(f'First part: {first} (length {len1}), Second part: {second} (length {len2})')",
-          "testCases": [
-            {
-              "mode": "io",
-              "input": [],
-              "expected": "First part: Python (length 6), Second part: Rocks (length 5)"
-            }
-          ],
-          "structureRequirements": {
-            "mustUse": [
-              "f'"
-            ],
-            "forbidden": [
-              "eval(",
-              "exec("
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "name": "String Methods",
-      "description": "Common string methods in Python",
-      "mcqs": [
+          "explanation": "+ concatenates strings in Python."
+        },
         {
           "question": "What does the split() method do in Python?",
           "options": [
@@ -441,77 +246,36 @@
             "Converts a string into uppercase"
           ],
           "answer": 1,
-          "explanation": "split() divides a string into a list based on a delimiter (space by default).",
-          "topic": "String Methods"
-        },
-        {
-          "question": "Which method is used to convert all characters of a string to uppercase?",
-          "options": [
-            "upper()",
-            "capitalize()",
-            "casefold()",
-            "lower()"
-          ],
-          "answer": 0,
-          "explanation": "upper() converts all letters in the string to uppercase.",
-          "topic": "String Methods"
-        },
-        {
-          "question": "What will the following code print?\ntext = \"Python Programming\"\nprint(text[7:12])",
-          "options": [
-            "Progr",
-            "Progrm",
-            "on Pr",
-            "n Pro"
-          ],
-          "answer": 0,
-          "explanation": "text[7:12] slices characters from index 7 up to 11.",
-          "topic": "String Methods"
+          "explanation": "split() divides a string into a list based on a delimiter (space by default)."
         }
       ],
       "codeTasks": [
         {
-          "question": "You are given a string `s = '  Python is FUN  '`. Clean up the string by removing leading and trailing spaces, then convert it to lowercase and store in `clean_lower`. Next, count how many times the letter `'n'` appears in the cleaned string and store in `n_count`. Finally, print a message using an f-string: `'Cleaned string: <clean_lower>, n appears <n_count> times.'`",
-          "starterCode": "s = '  Python is FUN  '\n# Your code here",
-          "expectedOutput": "Cleaned string: python is fun, n appears 2 times.",
-          "solutionCode": "clean_lower = s.strip().lower()\nn_count = clean_lower.count('n')\nprint(f'Cleaned string: {clean_lower}, n appears {n_count} times.')",
+          "question": "Complete the program to display the string in uppercase.\n\nCode given:\n\ntext = 'PythonCoder123'\n\nYour task:\n1. Use the `upper()` method on the variable `text`.\n2. Print the result.",
+          "starterCode": "text = 'PythonCoder123'\n\n# Write your code here",
+          "expectedOutput": "PYTHONCODER123",
+          "solutionCode": "text = 'PythonCoder123'\n\nprint(text.upper())",
           "testCases": [
             {
               "mode": "io",
               "input": [],
-              "expected": "Cleaned string: python is fun, n appears 2 times."
+              "expected": "PYTHONCODER123",
+              "strict": true
             }
           ],
           "structureRequirements": {
-            "mustUse": [
-              ".strip()",
-              ".lower()",
-              ".count("
+            "mustUseStringMethods": [
+              "upper"
             ],
-            "forbidden": [
-              "eval(",
-              "exec("
-            ]
+            "mustUsePrint": true
           }
         }
       ]
     },
     {
       "name": "Functions",
-      "description": "Defining and using functions in Python",
+      "description": "",
       "mcqs": [
-        {
-          "question": "What will be the output of the following function?\ndef add(a, b=4):\n    return a + b\nprint(add(5))",
-          "options": [
-            "5",
-            "9",
-            "4",
-            "Error"
-          ],
-          "answer": 1,
-          "explanation": "b defaults to 4, so 5 + 4 = 9.",
-          "topic": "Functions"
-        },
         {
           "question": "Which of the following is the correct syntax for defining a function in Python?",
           "options": [
@@ -521,66 +285,64 @@
             "func():"
           ],
           "answer": 1,
-          "explanation": "Python functions are defined using def keyword.",
-          "topic": "Functions"
+          "explanation": "Python functions are defined using def keyword."
+        },
+        {
+          "question": "What will be the output of the following function?\ndef add(a, b=4):\n    return a + b\nprint(add(5))",
+          "options": [
+            "5",
+            "9",
+            "4",
+            "Error"
+          ],
+          "answer": 1,
+          "explanation": "b defaults to 4, so 5 + 4 = 9."
         }
       ],
       "codeTasks": [
         {
-          "question": "Write a function `square(n)` that takes a number `n` and returns its square. Then, write a function `sum_of_squares(a, b)` that returns the sum of squares of `a` and `b` using the `square` function.",
-          "starterCode": "# Your code here",
-          "expectedOutput": "sum_of_squares(2, 3) → 13",
-          "solutionCode": "def square(n):\n    return n * n\n\ndef sum_of_squares(a, b):\n    return square(a) + square(b)",
+          "question": "Complete the function `square(n)` so that it returns the square of `n`. The call to the function is already provided.",
+          "starterCode": "def square(n):\n    # Write your code here\n\nresult = square(4)\nprint(result)",
+          "expectedOutput": "16",
+          "solutionCode": "def square(n):\n    return n * n\n\nresult = square(4)\nprint(result)",
           "testCases": [
             {
               "mode": "function",
               "call": {
                 "name": "square",
                 "args": [
-                  3
+                  4
                 ]
               },
-              "expectedReturn": 9
+              "expectedReturn": 16
             },
             {
               "mode": "function",
               "call": {
-                "name": "sum_of_squares",
+                "name": "square",
                 "args": [
-                  2,
-                  3
-                ]
-              },
-              "expectedReturn": 13
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "sum_of_squares",
-                "args": [
-                  5,
                   5
                 ]
               },
-              "expectedReturn": 50
+              "expectedReturn": 25
             }
           ],
           "structureRequirements": {
             "functions": [
-              "square",
-              "sum_of_squares"
+              "square"
             ],
             "forbidden": [
               "eval(",
               "exec("
-            ]
+            ],
+            "mustUseReturn": true
           }
         }
       ]
     },
     {
       "name": "Loops",
-      "description": "While and for loops in Python",
+      "description": "",
       "mcqs": [
         {
           "question": "What is the output of the following code?\ni = 1\nwhile i < 4:\n    print(i, end=' ')\n    i += 1",
@@ -591,8 +353,7 @@
             "1 2"
           ],
           "answer": 0,
-          "explanation": "The loop prints 1, 2, 3 before i reaches 4.",
-          "topic": "Loops"
+          "explanation": "The loop prints 1, 2, 3 before i reaches 4."
         },
         {
           "question": "What is the purpose of the continue statement in a loop?",
@@ -603,8 +364,7 @@
             "To raise an error"
           ],
           "answer": 1,
-          "explanation": "continue skips the remaining statements in the current iteration and proceeds to the next iteration.",
-          "topic": "Loops"
+          "explanation": "continue skips the remaining statements in the current iteration and proceeds to the next iteration."
         },
         {
           "question": "How many times will the following loop run?\nfor i in range(1, 5):\n    print(i)",
@@ -615,8 +375,7 @@
             "6"
           ],
           "answer": 2,
-          "explanation": "range(1,5) generates 1,2,3,4 → 4 iterations.",
-          "topic": "Loops"
+          "explanation": "range(1,5) generates 1,2,3,4 → 4 iterations."
         }
       ],
       "codeTasks": [
@@ -645,8 +404,8 @@
       ]
     },
     {
-      "name": "Lists",
-      "description": "Working with Python lists",
+      "name": "Non-Primitive Data Types",
+      "description": "",
       "mcqs": [
         {
           "question": "What will be the output of the following code?\nnumbers = [45, 15, 35]\nnumbers.append([5, 2])\nprint(numbers)",
@@ -657,61 +416,8 @@
             "Error"
           ],
           "answer": 0,
-          "explanation": "append adds the argument as a single element; list becomes nested.",
-          "topic": "Lists"
-        }
-      ],
-      "codeTasks": [
-        {
-          "question": "Write a function named `average(lst)` that calculates and returns the average of all numbers in the given list.\n\nFollow these steps:\n1. Find the sum of all numbers in the list.\n2. Find the number of elements in the list.\n3. Divide the sum by the number of elements to get the average.\n4. Return the average value.\n\n",
-          "starterCode": "# Your code here\n",
-          "expectedOutput": "average([1, 2, 3, 4]) → 2.5",
-          "solutionCode": "def average(lst):\n    total = sum(lst)\n    count = len(lst)\n    return total / count if count != 0 else 0",
-          "testCases": [
-            {
-              "mode": "function",
-              "call": {
-                "name": "average",
-                "args": [
-                  [
-                    1,
-                    2,
-                    3,
-                    4
-                  ]
-                ]
-              },
-              "expectedReturn": 2.5
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "average",
-                "args": [
-                  [
-                    10,
-                    0
-                  ]
-                ]
-              },
-              "expectedReturn": 5
-            }
-          ],
-          "structureRequirements": {
-            "mustUseForLoop": false,
-            "mustUseWhileLoop": false,
-            "forbidden": [
-              "eval(",
-              "exec("
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "name": "Tuples",
-      "description": "Working with Python tuples",
-      "mcqs": [
+          "explanation": "append adds the argument as a single element; list becomes nested."
+        },
         {
           "question": "Can tuples contain different data types?",
           "options": [
@@ -719,8 +425,7 @@
             "No"
           ],
           "answer": 0,
-          "explanation": "Tuples can contain elements of different types.",
-          "topic": "Tuples"
+          "explanation": "Tuples can contain elements of different types."
         },
         {
           "question": "What is the difference between a list and a tuple?",
@@ -731,70 +436,8 @@
             "Values can be accessed by their index in lists but not in tuples"
           ],
           "answer": 2,
-          "explanation": "Lists are mutable; tuples are immutable.",
-          "topic": "Tuples"
-        }
-      ],
-      "codeTasks": [
-        {
-          "question": "Write a function named `max_in_tuple(t)` that returns the largest element in a given tuple.\n\nFollow these steps:\n1. Check if the tuple is not empty.\n2. Find the maximum element in the tuple.\n3. Return the maximum value.\n\n",
-          "starterCode": "# Your code here\n",
-          "expectedOutput": "max_in_tuple((1, 5, 3)) → 5",
-          "solutionCode": "def max_in_tuple(t):\n    if len(t) == 0:\n        return None\n    maximum = t[0]\n    for num in t:\n        if num > maximum:\n            maximum = num\n    return maximum",
-          "testCases": [
-            {
-              "mode": "function",
-              "call": {
-                "name": "max_in_tuple",
-                "args": [
-                  [
-                    1,
-                    5,
-                    3
-                  ]
-                ]
-              },
-              "expectedReturn": 5
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "max_in_tuple",
-                "args": [
-                  [
-                    -2,
-                    -9,
-                    -1
-                  ]
-                ]
-              },
-              "expectedReturn": -1
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "max_in_tuple",
-                "args": [
-                  []
-                ]
-              },
-              "expectedReturn": null
-            }
-          ],
-          "structureRequirements": {
-            "mustUseForLoop": true,
-            "mustUseWhileLoop": false,
-            "forbidden": [
-              "max("
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "name": "Dictionaries",
-      "description": "Working with Python dictionaries",
-      "mcqs": [
+          "explanation": "Lists are mutable; tuples are immutable."
+        },
         {
           "question": "Keys in the dictionary are ______",
           "options": [
@@ -802,8 +445,7 @@
             "immutable"
           ],
           "answer": 1,
-          "explanation": "Dictionary keys must be immutable.",
-          "topic": "Dictionaries"
+          "explanation": "Dictionary keys must be immutable."
         },
         {
           "question": "What is the result of the following code?\nfruit_count = {'apple': 1, 'orange': 2}\nfruit_count['orange'] = 3\nprint(fruit_count)",
@@ -814,68 +456,8 @@
             "{'orange': 3, 'apple': 1}"
           ],
           "answer": 1,
-          "explanation": "The value of 'orange' key is updated to 3.",
-          "topic": "Dictionaries"
-        }
-      ],
-      "codeTasks": [
-        {
-          "question": "Complete the function `get_value(d, key)` that returns the value for the given key in dictionary `d`. If the key does not exist, return the string `'Not found'`.\n\nSteps:\n1. Check if the key exists in the dictionary.\n2. If yes, return its value.\n3. Otherwise, return `'Not found'`.\n\n",
-          "starterCode": "def get_value(d, key):\n    # Your code here\n    pass",
-          "expectedOutput": "get_value({'a':1}, 'b') → 'Not found'",
-          "solutionCode": "def get_value(d, key):\n    if key in d:\n        return d[key]\n    else:\n        return 'Not found'",
-          "testCases": [
-            {
-              "mode": "function",
-              "call": {
-                "name": "get_value",
-                "args": [
-                  {
-                    "a": 1
-                  },
-                  "a"
-                ]
-              },
-              "expectedReturn": 1
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "get_value",
-                "args": [
-                  {
-                    "a": 1
-                  },
-                  "b"
-                ]
-              },
-              "expectedReturn": "Not found"
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "get_value",
-                "args": [
-                  {},
-                  "x"
-                ]
-              },
-              "expectedReturn": "Not found"
-            }
-          ],
-          "structureRequirements": {
-            "mustUseIfCondition": true,
-            "forbidden": [
-              "get("
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "name": "Sets",
-      "description": "Working with Python sets",
-      "mcqs": [
+          "explanation": "The value of 'orange' key is updated to 3."
+        },
         {
           "question": "Can sets have duplicate elements?",
           "options": [
@@ -883,8 +465,7 @@
             "No"
           ],
           "answer": 1,
-          "explanation": "Sets automatically remove duplicates.",
-          "topic": "Sets"
+          "explanation": "Sets automatically remove duplicates."
         },
         {
           "question": "What will the following code output?\ns1 = {1, 2, 3}\ns2 = {3, 4, 5}\nprint(s1 & s2)",
@@ -895,79 +476,8 @@
             "{1, 2}"
           ],
           "answer": 0,
-          "explanation": "& operator returns intersection of sets.",
-          "topic": "Sets"
-        }
-      ],
-      "codeTasks": [
-        {
-          "question": "Complete the function `common_elements(s1, s2)` that returns a set of elements common to both sets.\n\nSteps:\n1. Convert both inputs into sets.\n2. Find the common elements present in both sets using &.\n3. Return the resulting set.\n\n",
-          "starterCode": "def common_elements(s1, s2):\n    # Your code here\n    pass",
-          "expectedOutput": "common_elements({1,2,3}, {2,3,4}) → {2, 3}",
-          "solutionCode": "def common_elements(s1, s2):\n    result = set()\n    for item in s1:\n        if item in s2:\n            result.add(item)\n    return result",
-          "testCases": [
-            {
-              "mode": "function",
-              "call": {
-                "name": "common_elements",
-                "args": [
-                  [
-                    1,
-                    2,
-                    3
-                  ],
-                  [
-                    2,
-                    3,
-                    4
-                  ]
-                ]
-              },
-              "expectedPy": "{2, 3}"
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "common_elements",
-                "args": [
-                  [
-                    1,
-                    1,
-                    1
-                  ],
-                  [
-                    1
-                  ]
-                ]
-              },
-              "expectedPy": "{1}"
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "common_elements",
-                "args": [
-                  [],
-                  [
-                    5,
-                    6
-                  ]
-                ]
-              },
-              "expectedPy": "set()"
-            }
-          ],
-          "structureRequirements": {
-            "mustUseForLoop": false,
-            "forbidden": []
-          }
-        }
-      ]
-    },
-    {
-      "name": "Iterating Through Iterables",
-      "description": "Loops and iteration over different Python iterables",
-      "mcqs": [
+          "explanation": "& operator returns intersection of sets."
+        },
         {
           "question": "What will the following code output?\nnumbers = [10, 20, 30, 40]\nfor num in numbers:\n    print(num, end=\" \")",
           "options": [
@@ -977,135 +487,7 @@
             "Error"
           ],
           "answer": 0,
-          "explanation": "Iterates through the list in order.",
-          "topic": "Iterating Through Iterables"
-        },
-        {
-          "question": "What will this code print?\nmy_tuple = (1, 2, 3)\nfor val in my_tuple:\n    print(val * 2, end=\" \")",
-          "options": [
-            "2 4 6",
-            "1 2 3",
-            "2 3 4 5 6",
-            "Error"
-          ],
-          "answer": 0,
-          "explanation": "Each element is multiplied by 2.",
-          "topic": "Iterating Through Iterables"
-        },
-        {
-          "question": "What is the correct way to iterate through a dictionary?\nfruit_count = {\"apple\": 2, \"orange\": 3}\nfor key in fruit_count:\n    print(key, fruit_count[key])",
-          "options": [
-            "apple orange",
-            "apple 2 orange 3",
-            "apple: 2 orange: 3",
-            "Error"
-          ],
-          "answer": 1,
-          "explanation": "Iterating keys and accessing their values prints key-value pairs.",
-          "topic": "Iterating Through Iterables"
-        },
-        {
-          "question": "What will this code print?\nmy_set = {1, 2, 3}\nfor item in my_set:\n    print(item, end=\" \")",
-          "options": [
-            "1 2 3",
-            "3 2 1",
-            "Error",
-            "None"
-          ],
-          "answer": 0,
-          "explanation": "Sets are iterable; prints elements in arbitrary order (may vary).",
-          "topic": "Iterating Through Iterables"
-        },
-        {
-          "question": "Which of the following iterables cannot be used in a for loop?",
-          "options": [
-            "Lists",
-            "Tuples",
-            "Dictionaries",
-            "None of the above"
-          ],
-          "answer": 3,
-          "explanation": "All listed types are iterable; 'None of the above' is correct.",
-          "topic": "Iterating Through Iterables"
-        }
-      ],
-      "codeTasks": [
-        {
-          "question": "Complete the function `find_duplicates(lst)` that returns a set of elements that occur more than once in the given list. Use a for loop to iterate through the list.\n\nSteps:\n1. Initialize two empty sets: `seen` and `duplicates`.\n2. Iterate through the elements of `lst` using a for loop.\n3. If an element is already in `seen`, add it to `duplicates`. Otherwise, add it to `seen`.\n4. Return the `duplicates` set.\n\n",
-          "starterCode": "def find_duplicates(lst):\n    # Your code here\n    pass",
-          "expectedOutput": "find_duplicates([1, 2, 2, 3, 4, 4]) → {2, 4}",
-          "solutionCode": "def find_duplicates(lst):\n    seen = set()\n    duplicates = set()\n    for item in lst:\n        if item in seen:\n            duplicates.add(item)\n        else:\n            seen.add(item)\n    return duplicates",
-          "testCases": [
-            {
-              "mode": "function",
-              "call": {
-                "name": "find_duplicates",
-                "args": [
-                  [
-                    1,
-                    2,
-                    2,
-                    3,
-                    4,
-                    4
-                  ]
-                ]
-              },
-              "expectedPy": "{2, 4}"
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "find_duplicates",
-                "args": [
-                  [
-                    5,
-                    5,
-                    5,
-                    5
-                  ]
-                ]
-              },
-              "expectedPy": "{5}"
-            },
-            {
-              "mode": "function",
-              "call": {
-                "name": "find_duplicates",
-                "args": [
-                  [
-                    1,
-                    2,
-                    3,
-                    4
-                  ]
-                ]
-              },
-              "expectedPy": "set()"
-            }
-          ],
-          "structureRequirements": {
-            "mustUseForLoop": true,
-            "forbidden": []
-          }
-        }
-      ]
-    },
-    {
-      "name": "Membership Operators",
-      "description": "Using in and not in operators",
-      "mcqs": [
-        {
-          "question": "What will the following code output?\nmy_list = [1, 2, 3, 4]\nprint(5 in my_list)",
-          "options": [
-            "True",
-            "False",
-            "Error",
-            "None"
-          ],
-          "answer": 1,
-          "explanation": "5 is not in the list, so it returns False.",
-          "topic": "Membership Operators"
+          "explanation": "Iterates through the list in order."
         },
         {
           "question": "What does the not in operator do?",
@@ -1116,52 +498,15 @@
             "None of the above."
           ],
           "answer": 2,
-          "explanation": "not in returns True if the element is absent in the sequence.",
-          "topic": "Membership Operators"
-        },
-        {
-          "question": "What will the output of this code be?\nmy_string = \"Python\"\nprint('y' in my_string)",
-          "options": [
-            "True",
-            "False",
-            "Error",
-            "None"
-          ],
-          "answer": 0,
-          "explanation": "'y' exists in 'Python', so it returns True.",
-          "topic": "Membership Operators"
-        },
-        {
-          "question": "What will this code print?\nmy_dict = {\"key1\": \"value1\", \"key2\": \"value2\"}\nprint(\"key1\" in my_dict)",
-          "options": [
-            "True",
-            "False",
-            "Error",
-            "None"
-          ],
-          "answer": 0,
-          "explanation": "Checking key existence in dictionary returns True.",
-          "topic": "Membership Operators"
-        },
-        {
-          "question": "What will be the result of the following expression?\nmy_set = {1, 2, 3}\nprint(4 not in my_set)",
-          "options": [
-            "True",
-            "False",
-            "Error",
-            "None"
-          ],
-          "answer": 0,
-          "explanation": "4 is not in the set, so it returns True.",
-          "topic": "Membership Operators"
+          "explanation": "not in returns True if the element is absent in the sequence."
         }
       ],
       "codeTasks": [
         {
-          "question": "Write a program that checks if the entered password contains the '@' character using a membership operator. If it contains '@', print 'Valid password'; otherwise, print 'Invalid password'.",
-          "starterCode": "password = input('Enter password: ')\n# Your code here",
+          "question": "Complete the program to check if the entered password contains the '@' character using a membership operator. If it contains '@', print 'Valid password'; otherwise, print 'Invalid password'.",
+          "starterCode": "password = input('Enter password: ')\n\n# Write your code here",
           "expectedOutput": "Enter password: my@pass → Valid password",
-          "solutionCode": "password = input('Enter password: ')\nif '@' in password:\n    print('Valid password')\nelse:\n    print('Invalid password')",
+          "solutionCode": "password = input('Enter password: ')\n\nif '@' in password:\n    print('Valid password')\nelse:\n    print('Invalid password')",
           "testCases": [
             {
               "mode": "io",
