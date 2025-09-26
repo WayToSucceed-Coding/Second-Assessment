@@ -288,15 +288,15 @@
           "explanation": "Python functions are defined using def keyword."
         },
         {
-          "question": "What will be the output of the following function?\ndef add(a, b=4):\n    return a + b\nprint(add(5))",
+          "question": "What will be the output of the following function?\ndef multiply(a, b):\n    return a * b\n\nprint(multiply(3, 4))",
           "options": [
-            "5",
-            "9",
-            "4",
+            "7",
+            "12",
+            "34",
             "Error"
           ],
           "answer": 1,
-          "explanation": "b defaults to 4, so 5 + 4 = 9."
+          "explanation": "The function multiplies the two arguments: 3 * 4 = 12."
         }
       ],
       "codeTasks": [
