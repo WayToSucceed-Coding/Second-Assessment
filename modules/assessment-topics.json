@@ -410,13 +410,13 @@
         {
           "question": "What will be the output of the following code?\nnumbers = [45, 15, 35]\nnumbers.append([5, 2])\nprint(numbers)",
           "options": [
+            "[45, 15, 35, [5, 2]]",
             "[45, 15, 35, 5, 2]",
-            "[35, 15, 45]",
             "[45, 15, 35]",
             "Error"
           ],
           "answer": 0,
-          "explanation": "append adds the argument as a single element; list becomes nested."
+          "explanation": "The append() method adds its argument as a single element to the end of the list. Here, [5, 2] is added as a nested list, so numbers becomes [45, 15, 35, [5, 2]]."
         },
         {
           "question": "Can tuples contain different data types?",
